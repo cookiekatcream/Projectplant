@@ -1,5 +1,7 @@
-# ai-data-science
-Practice repository for learning Git, Github, and data science.
+# AI Data Science
 
+This repository is used to practice Git, GitHub, Python, and data science.
 
-modified on remote
+## First Program
+
+The `analysis.py` program calculates the average of three sample scores.
