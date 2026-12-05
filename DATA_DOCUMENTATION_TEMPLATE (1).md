@@ -2,33 +2,21 @@
 
 ## 1. Dataset Name
 
-**Dataset Name:**  
+**Plant Growth Data Classification:**  
 
 ---
 
 ## 2. Data Source
 
-**Organization / Website:**  
+**Organization / Website:Kaggle**  
 
-**Dataset URL:**  
-
-**Date Accessed:**  
-
-Example:
-
-```text
-Organization: UCI Machine Learning Repository
-URL: https://...
-Date Accessed: 2026-09-12
-```
+**Dataset URL:https://www.kaggle.com/datasets/gorororororo23/plant-growth-data-classification?resource=download**  
 
 ---
 
 ## 3. Why I Chose This Dataset
 
-Explain why this dataset is useful for your project.
-
-Write 2–4 sentences.
+This dataset is useful for my project, as it has all the factors that I need. It perfectally suits my projects needs, as it has factors that may impact plant growth, and a metric for the plant growth. 
 
 ---
 
@@ -36,22 +24,17 @@ Write 2–4 sentences.
 
 | Item | Description |
 |---|---|
-| Number of rows | |
-| Number of columns | |
-| File format | CSV / Excel / JSON / Other |
-| Target variable | |
-| Main feature types | Numerical / Categorical / Image / Text / Other |
+| Number of rows | 193 |
+| Number of columns |7 |
+| File format | CSV |
+| Target variable | Growth Milestone|
+| Main feature types | Categorial |
 
 ---
 
 ## 5. What Does One Row Represent?
 
-Explain what one record in the dataset represents.
-
-Example:
-
-> Each row represents one person and contains information about eating habits, physical activity, and weight category.
-
+Each row represents one plant thats data has been recorded. 
 ---
 
 ## 6. Important Variables
@@ -60,12 +43,10 @@ Describe the most important columns.
 
 | Variable | Meaning | Type | Example |
 |---|---|---|---|
-| age | Age of the person | Numerical | 17 |
-| physical_activity | Level of physical activity | Numerical | 2 |
-| transportation | Main transportation method | Categorical | Walking |
-| target | Value to predict | Categorical | Normal Weight |
-
-Add or remove rows as needed.
+| Growth milestone | Descriptions or markers indicating stages or significant events in the growth process of the plants. | Numerical | 1 |
+| Soil type | Type of soil used | Categorial | sandy |
+| Fertilizer | Type of fertilizer used | Categorical | None |
+| Sunlight Hours | Amount of sunlight a plant recieved | Numerical | 7.3 |
 
 ---
 
@@ -73,17 +54,17 @@ Add or remove rows as needed.
 
 Complete this section if your project predicts something.
 
-**Target Variable:**  
+**Target Variable: Growth Milestone**  
 
 **What does it represent?**
 
-Write a short explanation.
+It represents whether or not a plant or not has hit a stage or significant event in the growth process of the plant, and how many.
 
 **Possible target values:**
 
-- 
-- 
-- 
+- 0
+- 1
+- 2
 
 ---
 
@@ -92,12 +73,7 @@ Write a short explanation.
 ### Missing Values
 
 Are there missing values?
-
-- [ ] Yes
-- [ ] No
-- [ ] I have not checked yet
-
-If yes, explain:
+No
 
 ---
 
@@ -105,40 +81,22 @@ If yes, explain:
 
 Are there duplicate records?
 
-- [ ] Yes
-- [ ] No
-- [ ] I have not checked yet
-
----
+Has not been checked
 
 ### Unusual or Incorrect Values
 
 Did you find possible errors or unusual values?
 
-Examples:
-
-- Negative ages
-- Impossible measurements
-- Extreme outliers
-- Incorrect categories
-
-**Notes:**
+**Notes: No**
 
 ---
 
 ## 9. Data Cleaning
 
 Describe what you changed.
+None was changed
 
-| Cleaning Step | What I Did | Why |
-|---|---|---|
-| Missing values | | |
-| Duplicate records | | |
-| Data types | | |
-| Category names | | |
-| Outliers | | |
-
----
+--- 
 
 ## 10. Feature Preparation
 
