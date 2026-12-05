@@ -1,63 +1,40 @@
-# Project Idea
+# Plant Project
 
 ## 1. Project Title
 
-**Project Title:**  
-Write a short and clear title for your project.
-
-Example:  
-`Can Lifestyle Patterns Help Explain Obesity Risk?`
-
+**How well do plants grow under certain circumstances?:**  
 ---
 
 ## 2. Problem or Research Question
 
-What question do you want to investigate?
-
-**Research Question:**
-
-> Write your main question here.
-
-Example:
-
-> Can eating habits and physical activity help explain a person's obesity risk?
+**What factor impacts platn growth the most?:**
 
 ---
 
 ## 3. Why This Project Matters
 
-Explain why you chose this topic.
+This project can help even ameteur gardeners take care of their own plants at home. It can also help at a larger scale.
 
-Think about:
-
-- Why is this problem interesting?
-- Who could benefit from understanding it?
-- Why is it worth studying?
 
 **My Motivation:**
 
-Write 2–4 sentences here.
-
+Plants are very cool. I have plants at home, and we garden every year. I would like to figure out what I can do to make plants grow bigger and better. 
 ---
 
 ## 4. Dataset
 
-**Dataset Name:**  
+**Dataset Name: plant growth data**  
 
-**Dataset Source:**  
+**Dataset Source:kaggle** 
 
-**Dataset Link:**  
+**Dataset Link: https://www.kaggle.com/datasets/gorororororo23/plant-growth-data-classification?resource=download**  
 
 **What does the dataset contain?**
 
-Write 2–4 sentences describing the data.
-
-Example:
-
-- Number of rows:
-- Number of columns:
-- Important features:
-- Target variable:
+- Number of rows: 193
+- Number of columns: 7 
+- Important features: Soil, Amount of sunlight, growth milestone reached
+- Target variable: growth milestone reached
 
 ---
 
@@ -65,18 +42,9 @@ Example:
 
 List 2–4 questions you want to answer.
 
-1.  
-2.  
+1.  How much does soil affect plant growth?
+2.  How much does Fertilizer type affect plant growth?
 3.  
-4.  
-
-Examples:
-
-- Which features appear most related to the target?
-- Are there interesting patterns in the data?
-- Can a machine learning model make useful predictions?
-- Which model performs best?
-
 ---
 
 ## 6. Planned Data Analysis
@@ -109,10 +77,10 @@ Check the methods you expect to use.
 
 Complete this section if your project uses machine learning.
 
-**Prediction Target:**  
+**Prediction Target:Accurately predicts if plant will hit milestone**  
 
 **Possible Input Features:**  
-
+Data
 **Models I may try:**
 
 - [ ] Logistic Regression
@@ -129,27 +97,14 @@ Complete this section if your project uses machine learning.
 
 What measurements will help you decide whether your model or analysis worked?
 
-Examples:
 
 ### For classification
 
 - Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion matrix
 
 ### For regression
-
-- MAE
-- RMSE
 - R²
 
-**Metrics I plan to use:**
-
-1.  
-2.  
-3.  
 
 ---
 
@@ -161,8 +116,7 @@ It is okay if your prediction turns out to be wrong.
 
 **My Prediction / Hypothesis:**
 
-Write 2–4 sentences here.
-
+I expect to discover what factors impact plants the most. 
 ---
 
 ## 10. Possible Challenges
@@ -180,9 +134,9 @@ Examples:
 
 **Possible Challenges:**
 
-1.  
-2.  
-3.  
+1.  Biased data
+2.  Small data
+3.  Unbalanced classes
 
 ---
 
@@ -205,18 +159,7 @@ By the end of the project, I plan to create:
 
 ## 12. Simple Project Timeline
 
-| Stage | Goal |
-|---|---|
-| 1 | Select project idea and dataset |
-| 2 | Understand and clean the data |
-| 3 | Explore and visualize the data |
-| 4 | Build baseline analysis/model |
-| 5 | Improve and evaluate the model |
-| 6 | Explain results and limitations |
-| 7 | Complete GitHub documentation |
-| 8 | Prepare final report and presentation |
 
----
 
 ## 13. Mentor Review
 
